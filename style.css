@@ -1,0 +1,418 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background-color: #111;
+    border-bottom: 1px solid #b89646;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #d4af37;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+.book-btn {
+    background: #d4af37;
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.75) 15%,
+        rgba(0, 0, 0, 0.40) 100%
+    ),
+    url("images/salon.png") 
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #d4af37;
+    letter-spacing: 4px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #d4af37;
+}
+
+.hero-text {
+    color: #bbb;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #111;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+.about {
+    padding: 100px 7%;
+    background-color: #111;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.about h2 span {
+    color: #d4af37;
+}
+
+.about-content p:last-child {
+    color: #bbb;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.services {
+    padding: 100px 7%;
+    text-align: center;
+    background: #0b0b0b;
+}
+
+.services h2 {
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+
+.services h2 span {
+    color: #d4af37;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.service-card {
+    background: #161616;
+    border: 1px solid #8b702d;
+    padding: 40px 25px;
+    width: 30%;
+    transition: 0.3s;
+}
+
+.service-card h3 {
+    color: #d4af37;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.service-card p {
+    color: #bbb;
+    line-height: 1.7;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: #d4af37;
+}
+
+.gallery {
+    padding: 100px 7%;
+    background: #111;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+
+.gallery h2 span {
+    color: #d4af37;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-container img {
+    width: 300;
+    height: 300px;
+    object-fit: cover;
+    border: 1px solid #d4af37;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+}
+
+.image-popup {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    justify-content: center;
+    align-items: center;
+}
+
+.image-popup img {
+    max-width: 80%;
+    max-height: 80%;
+    border: 2px solid #d4af37;
+}
+
+.image-popup span {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+.contact {
+    padding: 100px 7%;
+    background: #0b0b0b;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+.contact h2 span {
+    color: #d4af37;
+}
+
+.contact-content {
+    color: #bbb;
+    line-height: 2;
+    margin-bottom: 40px;
+}
+
+.booking-form {
+    max-width: 550px;
+    margin: auto;
+    padding: 40px;
+    background: #161616;
+    border: 1px solid #d4af37;
+}
+
+.booking-form h3 {
+    color: #d4af37;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.booking-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.booking-form input,
+.booking-form select {
+    padding: 14px;
+    background: #222;
+    color: white;
+    border: 1px solid #555;
+    outline: none;
+}
+
+.booking-form button {
+    padding: 15px;
+    background: #d4af37;
+    color: black;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.booking-form button:hover {
+    background: white;
+}
+
+.footer {
+    background: #111;
+    padding: 50px 7%;
+    text-align: center;
+    border-top: 1px solid #d4af37;
+}
+
+.footer h2 {
+    color: white;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.footer h2 span {
+    color: #d4af37;
+}
+
+.footer p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #d4af37;
+}
+
+.footer .copyright {
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* Luxury Gold Frames */
+
+.hero,
+.about,
+.services,
+.gallery,
+.contact,
+.footer {
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    margin: 15px 2%;
+    overflow: hidden;
+}
+
+/* Admin Dashboard */
+
+.dashboard {
+    min-height: 100vh;
+    padding: 60px 7%;
+    background: #0b0b0b;
+    text-align: center;
+}
+
+.dashboard h1 {
+    color: white;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.dashboard h1 span {
+    color: #d4af37;
+}
+
+.dashboard h2 {
+    color: #d4af37;
+    margin-bottom: 40px;
+}
+
+#bookingList {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.booking-card {
+    background: #161616;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: left;
+}
+
+.booking-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.booking-card p {
+    color: #ddd;
+    margin: 10px 0;
+}
